@@ -1,0 +1,13 @@
+# Python environments (rebuild from requirements.txt)
+.venv/
+.venv312/
+__pycache__/
+# Run outputs: weights, predictions, logs
+results/
+results_*/
+comparison/
+run_log.txt
+*.pt
+# The CrohnIPI dataset is licensed and is never committed
+DataCrohnIPI/
+*.zip
